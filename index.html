@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Weather Dashboard</h1>
+            <div class="search-container">
+                <input type="text" id="locationInput" placeholder="Search location...">
+                <button id="searchBtn">Search</button>
+                <button id="currentLocationBtn">📍 Current Location</button>
+            </div>
+        </header>
+
+        <!-- Current Weather Section -->
+        <section class="current-weather">
+            <div class="weather-main">
+                <h2 id="locationName">Loading...</h2>
+                <div class="weather-icon" id="weatherIcon">☀️</div>
+                <div class="temperature" id="mainTemp">--°</div>
+                <p id="weatherDescription">--</p>
+                <p class="feels-like">Feels like <span id="feelsLike">--°</span></p>
+            </div>
+        </section>
+
+        <!-- Weather Metrics -->
+        <section class="weather-metrics">
+            <div class="metric-card">
+                <div class="metric-icon">💨</div>
+                <div class="metric-info">
+                    <p class="metric-label">Wind Speed</p>
+                    <p class="metric-value" id="windSpeed">-- km/h</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-icon">💧</div>
+                <div class="metric-info">
+                    <p class="metric-label">Humidity</p>
+                    <p class="metric-value" id="humidity">--%</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-icon">🎚️</div>
+                <div class="metric-info">
+                    <p class="metric-label">Pressure</p>
+                    <p class="metric-value" id="pressure">-- hPa</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-icon">👁️</div>
+                <div class="metric-info">
+                    <p class="metric-label">Visibility</p>
+                    <p class="metric-value" id="visibility">-- km</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-icon">🌅</div>
+                <div class="metric-info">
+                    <p class="metric-label">Sunrise</p>
+                    <p class="metric-value" id="sunrise">--:--</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-icon">🌇</div>
+                <div class="metric-info">
+                    <p class="metric-label">Sunset</p>
+                    <p class="metric-value" id="sunset">--:--</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hourly Forecast -->
+        <section class="hourly-forecast">
+            <h3>Hourly Forecast</h3>
+            <div class="hourly-container" id="hourlyContainer"></div>
+        </section>
+
+        <!-- 5-Day Forecast -->
+        <section class="daily-forecast">
+            <h3>5-Day Forecast</h3>
+            <div class="daily-container" id="dailyContainer"></div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Last updated: <span id="lastUpdated">--</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
